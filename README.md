@@ -34,13 +34,13 @@ Kontenery komunikują się pośrednio przez **wspólny wolumen**, a nie bezpośr
 
 ## 3. Struktura katalogów projektu
 
-pd1234-projekt-CONT/
-├── Dockerfile
-├── docker-compose.yml
-├── nginx.conf
-├── README.md
-└── input/
-   └── SRR8786200_1.fastq.gz
+- pd1234-projekt-CONT/
+- ├── Dockerfile
+- ├── docker-compose.yml
+- ├── nginx.conf
+- ├── README.md
+- └── input/
+-     └── SRR8786200_1.fastq.gz
 
 ---
 
